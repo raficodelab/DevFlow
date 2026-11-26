@@ -24,3 +24,7 @@ npm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
+# Local AI agent skills
+apps/api/.agents/
+apps/api/.claude/
+apps/api/.windsurf/

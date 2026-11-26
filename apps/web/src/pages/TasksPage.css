@@ -218,3 +218,81 @@
     max-width: none;
   }
 }
+/* API Loading State */
+
+.tasks-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 240px;
+  color: #64748b;
+}
+
+.task-spinner {
+  animation: task-spin 0.8s linear infinite;
+}
+
+@keyframes task-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* API Error State */
+
+.task-api-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+  background: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+  font-size: 14px;
+}
+
+.task-api-error > svg {
+  flex-shrink: 0;
+}
+
+.task-api-error > span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task-dismiss-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Pending Task Operations */
+
+.kanban-card-pending {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.tasks-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tasks-page input:disabled,
+.tasks-page textarea:disabled,
+.tasks-page select:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

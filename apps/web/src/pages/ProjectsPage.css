@@ -255,3 +255,43 @@
     padding: 20px;
   }
 }
+/* API loading spinner */
+.project-spinner {
+  animation: project-spin 0.9s linear infinite;
+}
+
+@keyframes project-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* API error messages */
+.project-error {
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 8px;
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Disabled buttons */
+.projects-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Disabled form fields */
+.project-modal input:disabled,
+.project-modal textarea:disabled,
+.project-modal select:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
