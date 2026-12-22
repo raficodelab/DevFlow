@@ -1,0 +1,13 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --prefix apps/api --include=dev && npm ci --prefix apps/web --include=dev",
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "apps/web/dist",
+  "functions": { "api/index.mjs": { "includeFiles": "apps/api/src/**" } },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/dashboard/:path*", "destination": "/index.html" },
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/signup", "destination": "/index.html" }
+  ]
+}
